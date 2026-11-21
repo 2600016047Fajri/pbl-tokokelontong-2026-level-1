@@ -21,7 +21,7 @@
 | **Petugas Liaison (Narahubung)**      | Fajri Alfiturrahman-2600016047                |
 | **Nama Unit Usaha Mitra (UMKM)**      | Toko kelontong bu Yati                        |
 | **Bidang Usaha & Produk Utama**       | Ritel Kelontong & Bahan Kebutuhan Sehari-hari |
-| **Alamat Lengkap & Jarak Kampus**     | \[ Alamat Fisik / Lokasi Usaha \]             |
+| **Alamat Lengkap & Jarak Kampus**     | \[ Jl. Potronanggan No.31, Kragilan, Tamanan, Kec. Banguntapan, Kabupaten Bantul, Daerah Istimewa Yogyakarta \]             |
 | **Nama & Peran Pemilik / Staf Mitra** |                                               |
 | **Jadwal Kunjungan Lapangan**         | 9 Oktober 2026                                |
 
