@@ -22,7 +22,7 @@
 | **Nama Unit Usaha Mitra (UMKM)**      | Toko kelontong bu Yati                        |
 | **Bidang Usaha & Produk Utama**       | Ritel Kelontong & Bahan Kebutuhan Sehari-hari |
 | **Alamat Lengkap & Jarak Kampus**     | \[ Jl. Potronanggan No.31, Kragilan, Tamanan, Kec. Banguntapan, Kabupaten Bantul, Daerah Istimewa Yogyakarta \]             |
-| **Nama & Peran Pemilik / Staf Mitra** |                                               |
+| **Nama & Peran Pemilik / Staf Mitra** |     Bapak Supanja                                          |
 | **Jadwal Kunjungan Lapangan**         | 9 Oktober 2026                                |
 
 ## Protokol Etika & Komitmen Kerahasiaan Data
