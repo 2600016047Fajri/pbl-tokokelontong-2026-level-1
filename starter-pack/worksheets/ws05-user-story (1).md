@@ -77,7 +77,7 @@ Saya ingin memiliki laporan transaksi penjualan yang tercatat dan akurat
 
 - **Sehingga (_So that_)**:
 
-Sehingga saya mengetahui Riwayat transaksi penjualan dan jumlah pemasukan atau pengeluaran toko.
+Sehingga saya mengetahui, saya mengelamai keuntungan atau kerugian.
 
 ### 4. Workspace B: Acceptance Criteria Berbasis Skenario (Given-When-Then)
 
