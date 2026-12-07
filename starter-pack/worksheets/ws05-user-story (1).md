@@ -37,7 +37,7 @@ Dalam tahap _Systems Analysis_, fokus utama tim adalah menentukan **APA (_What_)
 
 Petakan minimal **3 User Story Utama** yang langsung menjawab akar masalah pada D1 / WS04:
 
-#### User Story 1 (Prioritas Utama / Core Feature)
+#### User Story 1 (Pencatatan & Pemantauan Stok Barang)
 
 - **Sebagai (_As a_)**:
 
